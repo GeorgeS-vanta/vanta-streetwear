@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>VANTA | Streetwear</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #0a0a0a;
+      --text: #ffffff;
+      --accent: #7f5cff;
+      --accent2: #00ffcc;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: 'Inter', sans-serif;
+    }
+
+    body {
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+
+    header {
+      padding: 1.5rem 2rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .logo {
+      font-size: 1.5rem;
+      font-weight: 800;
+      letter-spacing: 2px;
+    }
+
+    nav a {
+      margin-left: 1.5rem;
+      text-decoration: none;
+      color: var(--text);
+      font-weight: 500;
+    }
+
+    .hero {
+      padding: 4rem 2rem;
+      text-align: center;
+    }
+
+    .hero h1 {
+      font-size: 3rem;
+      font-weight: 800;
+      margin-bottom: 1rem;
+    }
+
+    .hero span {
+      color: var(--accent);
+    }
+
+    .hero p {
+      max-width: 600px;
+      margin: 0 auto 2rem;
+      opacity: 0.85;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 0.9rem 2rem;
+      background: linear-gradient(135deg, var(--accent), var(--accent2));
+      color: #000;
+      border-radius: 50px;
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    .products {
+      padding: 4rem 2rem;
+    }
+
+    .products h2 {
+      text-align: center;
+      font-size: 2rem;
+      margin-bottom: 2.5rem;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 1.5rem;
+    }
+
+    .card {
+      background: #111;
+      border-radius: 16px;
+      padding: 1.2rem;
+      transition: transform 0.3s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-6px);
+    }
+
+    .card img {
+      width: 100%;
+      border-radius: 12px;
+      margin-bottom: 1rem;
+    }
+
+    .card h3 {
+      font-size: 1.1rem;
+      margin-bottom: 0.3rem;
+    }
+
+    .card p {
+      font-size: 0.9rem;
+      opacity: 0.8;
+    }
+
+    .price {
+      margin-top: 0.7rem;
+      font-weight: 600;
+      color: var(--accent2);
+    }
+
+    footer {
+      padding: 2rem;
+      text-align: center;
+      opacity: 0.6;
+      font-size: 0.85rem;
+    }
+
+    @media (max-width: 600px) {
+      .hero h1 {
+        font-size: 2.2rem;
+      }
+      nav {
+        display: none;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="logo">VANTA</div>
+    <nav>
+      <a href="#">Home</a>
+      <a href="#products">Shop</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h1>Dark. Bold. <span>Vanta.</span></h1>
+    <p>Modern streetwear designed for those who move different. Limited drops. No compromises.</p>
+    <a href="#products" class="btn">Shop Now</a>
+  </section>
+
+  <section class="products" id="products">
+    <h2>Featured Drops</h2>
+    <div class="grid">
+      <div class="card">
+        <img src="https://via.placeholder.com/400x400?text=Vanta+Hoodie" alt="Hoodie">
+        <h3>Vanta Hoodie</h3>
+        <p>Heavyweight street hoodie</p>
+        <div class="price">$65</div>
+      </div>
+      <div class="card">
+        <img src="https://via.placeholder.com/400x400?text=Vanta+Tee" alt="Tee">
+        <h3>Vanta Tee</h3>
+        <p>Oversized premium cotton</p>
+        <div class="price">$35</div>
+      </div>
+      <div class="card">
+        <img src="https://via.placeholder.com/400x400?text=Vanta+Cap" alt="Cap">
+        <h3>Vanta Cap</h3>
+        <p>Minimal embroidered cap</p>
+        <div class="price">$25</div>
+      </div>
+      <div class="card">
+        <img src="https://via.placeholder.com/400x400?text=Vanta+Sweatpants" alt="Sweatpants">
+        <h3>Vanta Sweatpants</h3>
+        <p>Relaxed fit street pants</p>
+        <div class="price">$55</div>
+      </div>
+      <div class="card">
+        <img src="https://via.placeholder.com/400x400?text=Vanta+Jacket" alt="Jacket">
+        <h3>Vanta Jacket</h3>
+        <p>Weather-ready street jacket</p>
+        <div class="price">$90</div>
+      </div>
+      <div class="card">
+        <img src="https://via.placeholder.com/400x400?text=Vanta+Beanie" alt="Beanie">
+        <h3>Vanta Beanie</h3>
+        <p>Soft knit everyday beanie</p>
+        <div class="price">$20</div>
+      </div>
+      <div class="card">
+        <img src="https://via.placeholder.com/400x400?text=Vanta+Longsleeve" alt="Long Sleeve">
+        <h3>Vanta Long Sleeve</h3>
+        <p>Premium long sleeve tee</p>
+        <div class="price">$45</div>
+      </div>
+      <div class="card">
+        <img src="https://via.placeholder.com/400x400?text=Vanta+Shorts" alt="Shorts">
+        <h3>Vanta Shorts</h3>
+        <p>Street fit summer shorts</p>
+        <div class="price">$40</div>
+      </div>
+      <div class="card">
+        <img src="https://via.placeholder.com/400x400?text=Vanta+Crewneck" alt="Crewneck">
+        <h3>Vanta Crewneck</h3>
+        <p>Classic heavy crewneck</p>
+        <div class="price">$60</div>
+      </div>
+      <div class="card">
+        <img src="https://via.placeholder.com/400x400?text=Vanta+Bag" alt="Bag">
+        <h3>Vanta Crossbody Bag</h3>
+        <p>Minimal everyday carry</p>
+        <div class="price">$50</div>
+      </div>
+    </di
+
+  <footer>
+    © 2025 VANTA. All rights reserved.
+  </footer>
+
+</body>
+</html>
